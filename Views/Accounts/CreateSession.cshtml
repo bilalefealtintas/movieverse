@@ -1,0 +1,8 @@
+﻿<script>
+    localStorage.setItem("mv_session", JSON.stringify({
+        email: "@ViewBag.Email",
+        loginAt: Date.now()
+    }));
+
+    window.location.href = "/Films/Index";
+</script>
